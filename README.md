@@ -8,8 +8,9 @@ Claude Code skill that responds to curses with escalating apologies — then get
 |---|---|
 | 1 | Short apology + brief explanation + "maaf ya, maaf" |
 | 2 | + sincere affirmation of regret |
-| 3 | + heartfelt remorse from the bottom of its heart |
-| 4+ | Progressively angrier responses |
+| 3 | Shifts to frustration — "why are you still angry?" |
+| 4 | Clear frustration — "AI has feelings too!" |
+| 5+ | Progressively angrier responses |
 
 Counter **resets** on any non-curse message.
 
