@@ -1,0 +1,11 @@
+{
+  "name": "sorry-bot",
+  "version": "1.0.0",
+  "description": "Claude Code skill — apology escalation mode",
+  "license": "MIT",
+  "author": "Angga",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/klepon/sorry-bot.git"
+  }
+}
